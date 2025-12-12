@@ -1,0 +1,1573 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\airspace_exc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\airspace_exc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\weather_exc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\weather_exc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\transaction_exc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\transaction_exc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\security_exc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\security_exc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\passport_exception.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\passport_exception.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\seat_status.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\seat_status.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\airline_exception.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\airline_exception.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\blacklist.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\blacklist.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\baggage_claim.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\baggage_claim.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\airport.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\airport.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\aircraft_map.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\aircraft_map.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\person.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\person.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\identifiable.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\identifiable.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\datetime.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\datetime.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\flyable.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\flyable.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\aircraft.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\aircraft.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\air_fraffic_control.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\air_fraffic_control.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\air_traffic_control.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\air_traffic_control.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\refund.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\refund.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\refund.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\refund.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\transaction.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\transaction.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\weather.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\weather.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\maintenance.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\maintenance.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\user_session.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\user_session.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\passenger.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\passenger.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\passport.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\passport.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\payment_processor.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\payment_processor.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\maintanable.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\maintanable.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\mobile_app.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\mobile_app.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\mobile_app.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\mobile_app.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\user_session.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\user_session.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\entertainment.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\entertainment.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\entertainment.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\entertainment.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\catering.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\catering.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\catering.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\catering.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\weather.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\weather.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\crew.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\crew.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\crew.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\crew.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\security.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\security.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\security.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\security.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\flightattendant.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\flightattendant.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\flightattendant.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\flightattendant.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\pilot.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\pilot.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\pilot.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\pilot.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\employee.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\employee.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\employee.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\employee.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\booking_system.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\booking_system.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\booking_system.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\booking_system.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\boarding_pass.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\boarding_pass.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\boarding_pass.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\boarding_pass.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\booking.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\booking.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\booking.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\booking.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\booking_seat.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\booking_seat.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\booking_seat.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\booking_seat.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\passenger.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\passenger.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\passport.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\passport.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\gate.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\gate.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\payment.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\payment.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\payment.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\payment.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\transaction.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\transaction.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\currency.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\currency.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\transaction_status.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\transaction_status.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\flight_cancel.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\flight_cancel.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\flight_cancel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\flight_cancel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\datetime.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\datetime.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\visa.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\visa.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\loyalty_program.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\loyalty_program.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\visa.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\visa.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\visa_type.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\visa_type.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\check_in.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\check_in.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\boarding.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\boarding.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\secure.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\secure.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\baggage_claim.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\baggage_claim.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\check_in.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\check_in.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\boarding.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\boarding.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\blacklist.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\blacklist.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\secure.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\secure.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\gate.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\gate.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\hangar.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\hangar.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\terminal.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\terminal.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\airport.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\airport.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\hangar.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\hangar.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\terminal.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\terminal.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\aircraft_map.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\aircraft_map.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\class.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\class.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\model.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\model.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\maintenance.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\maintenance.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\model.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\model.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\aircraft_type.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\aircraft_type.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\aircraft.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\aircraft.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\person.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\person.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\identifiable.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\identifiable.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\flight_status.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\flight_status.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\luggage.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\luggage.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\coord.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C89F442C-FCE6-4D50-BF6C-8CD59094A7EB}|airlinecomp\\airlinecomp.vcxproj|solutionrelative:airlinecomp\\coord.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "airline_exception.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\airline_exception.h",
+              "RelativeDocumentMoniker": "airlinecomp\\airline_exception.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\airline_exception.h",
+              "RelativeToolTip": "airlinecomp\\airline_exception.h",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:27:03.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "airspace_exc.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\airspace_exc.h",
+              "RelativeDocumentMoniker": "airlinecomp\\airspace_exc.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\airspace_exc.h*",
+              "RelativeToolTip": "airlinecomp\\airspace_exc.h*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-16T16:39:02.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "passport_exception.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\passport_exception.h",
+              "RelativeDocumentMoniker": "airlinecomp\\passport_exception.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\passport_exception.h*",
+              "RelativeToolTip": "airlinecomp\\passport_exception.h*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-16T16:36:32.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "security_exc.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\security_exc.h",
+              "RelativeDocumentMoniker": "airlinecomp\\security_exc.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\security_exc.h*",
+              "RelativeToolTip": "airlinecomp\\security_exc.h*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:28:34.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "transaction_exc.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\transaction_exc.h",
+              "RelativeDocumentMoniker": "airlinecomp\\transaction_exc.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\transaction_exc.h*",
+              "RelativeToolTip": "airlinecomp\\transaction_exc.h*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-16T16:37:30.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "weather_exc.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\weather_exc.h",
+              "RelativeDocumentMoniker": "airlinecomp\\weather_exc.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\weather_exc.h*",
+              "RelativeToolTip": "airlinecomp\\weather_exc.h*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-16T16:37:54.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "seat_status.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\seat_status.h",
+              "RelativeDocumentMoniker": "airlinecomp\\seat_status.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\seat_status.h",
+              "RelativeToolTip": "airlinecomp\\seat_status.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:51:08.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "blacklist.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\blacklist.h",
+              "RelativeDocumentMoniker": "airlinecomp\\blacklist.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\blacklist.h",
+              "RelativeToolTip": "airlinecomp\\blacklist.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-15T14:39:07.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "baggage_claim.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\baggage_claim.h",
+              "RelativeDocumentMoniker": "airlinecomp\\baggage_claim.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\baggage_claim.h",
+              "RelativeToolTip": "airlinecomp\\baggage_claim.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-15T14:38:35.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "airport.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\airport.h",
+              "RelativeDocumentMoniker": "airlinecomp\\airport.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\airport.h",
+              "RelativeToolTip": "airlinecomp\\airport.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:48:02.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "aircraft_map.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\aircraft_map.h",
+              "RelativeDocumentMoniker": "airlinecomp\\aircraft_map.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\aircraft_map.h",
+              "RelativeToolTip": "airlinecomp\\aircraft_map.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-15T14:37:34.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "person.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\person.h",
+              "RelativeDocumentMoniker": "airlinecomp\\person.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\person.h",
+              "RelativeToolTip": "airlinecomp\\person.h",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:16:37.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "identifiable.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\identifiable.h",
+              "RelativeDocumentMoniker": "airlinecomp\\identifiable.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\identifiable.h",
+              "RelativeToolTip": "airlinecomp\\identifiable.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:16:17.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "datetime.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\datetime.h",
+              "RelativeDocumentMoniker": "airlinecomp\\datetime.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\datetime.h",
+              "RelativeToolTip": "airlinecomp\\datetime.h",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:19:09.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "flyable.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\flyable.h",
+              "RelativeDocumentMoniker": "airlinecomp\\flyable.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\flyable.h",
+              "RelativeToolTip": "airlinecomp\\flyable.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:26:03.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "aircraft.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\aircraft.h",
+              "RelativeDocumentMoniker": "airlinecomp\\aircraft.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\aircraft.h",
+              "RelativeToolTip": "airlinecomp\\aircraft.h",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:22:48.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "air_fraffic_control.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\air_fraffic_control.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\air_fraffic_control.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\air_fraffic_control.cpp",
+              "RelativeToolTip": "airlinecomp\\air_fraffic_control.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-15T16:07:03.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "refund.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\refund.h",
+              "RelativeDocumentMoniker": "airlinecomp\\refund.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\refund.h",
+              "RelativeToolTip": "airlinecomp\\refund.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:23:47.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "air_traffic_control.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\air_traffic_control.h",
+              "RelativeDocumentMoniker": "airlinecomp\\air_traffic_control.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\air_traffic_control.h",
+              "RelativeToolTip": "airlinecomp\\air_traffic_control.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-15T14:40:19.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "refund.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\refund.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\refund.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\refund.cpp",
+              "RelativeToolTip": "airlinecomp\\refund.cpp",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-16T12:28:25.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "passenger.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\passenger.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\passenger.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\passenger.cpp",
+              "RelativeToolTip": "airlinecomp\\passenger.cpp",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAiwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-15T16:56:46.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "user_session.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\user_session.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\user_session.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\user_session.cpp",
+              "RelativeToolTip": "airlinecomp\\user_session.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-16T13:14:18.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "maintenance.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\maintenance.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\maintenance.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\maintenance.cpp",
+              "RelativeToolTip": "airlinecomp\\maintenance.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-15T15:43:22.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "weather.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\weather.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\weather.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\weather.cpp",
+              "RelativeToolTip": "airlinecomp\\weather.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-16T13:11:54.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "transaction.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\transaction.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\transaction.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\transaction.cpp",
+              "RelativeToolTip": "airlinecomp\\transaction.cpp",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAiwBUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-16T12:27:13.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "passport.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\passport.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\passport.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\passport.cpp",
+              "RelativeToolTip": "airlinecomp\\passport.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-15T16:55:38.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "payment_processor.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\payment_processor.h",
+              "RelativeDocumentMoniker": "airlinecomp\\payment_processor.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\payment_processor.h",
+              "RelativeToolTip": "airlinecomp\\payment_processor.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:26:45.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "maintanable.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\maintanable.h",
+              "RelativeDocumentMoniker": "airlinecomp\\maintanable.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\maintanable.h",
+              "RelativeToolTip": "airlinecomp\\maintanable.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:26:20.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "mobile_app.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\mobile_app.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\mobile_app.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\mobile_app.cpp",
+              "RelativeToolTip": "airlinecomp\\mobile_app.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-16T13:15:44.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "entertainment.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\entertainment.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\entertainment.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\entertainment.cpp",
+              "RelativeToolTip": "airlinecomp\\entertainment.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-16T13:13:36.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "catering.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\catering.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\catering.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\catering.cpp",
+              "RelativeToolTip": "airlinecomp\\catering.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-16T13:12:47.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "mobile_app.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\mobile_app.h",
+              "RelativeDocumentMoniker": "airlinecomp\\mobile_app.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\mobile_app.h",
+              "RelativeToolTip": "airlinecomp\\mobile_app.h",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-15T14:42:09.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "user_session.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\user_session.h",
+              "RelativeDocumentMoniker": "airlinecomp\\user_session.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\user_session.h",
+              "RelativeToolTip": "airlinecomp\\user_session.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-15T14:42:22.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "crew.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\crew.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\crew.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\crew.cpp",
+              "RelativeToolTip": "airlinecomp\\crew.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-16T13:08:03.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "entertainment.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\entertainment.h",
+              "RelativeDocumentMoniker": "airlinecomp\\entertainment.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\entertainment.h",
+              "RelativeToolTip": "airlinecomp\\entertainment.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:50:04.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "security.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\security.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\security.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\security.cpp",
+              "RelativeToolTip": "airlinecomp\\security.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-16T13:05:55.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "catering.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\catering.h",
+              "RelativeDocumentMoniker": "airlinecomp\\catering.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\catering.h",
+              "RelativeToolTip": "airlinecomp\\catering.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:49:48.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "flightattendant.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\flightattendant.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\flightattendant.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\flightattendant.cpp",
+              "RelativeToolTip": "airlinecomp\\flightattendant.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-16T13:04:51.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "weather.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\weather.h",
+              "RelativeDocumentMoniker": "airlinecomp\\weather.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\weather.h",
+              "RelativeToolTip": "airlinecomp\\weather.h",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:49:37.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "pilot.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\pilot.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\pilot.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\pilot.cpp",
+              "RelativeToolTip": "airlinecomp\\pilot.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-16T13:04:05.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "crew.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\crew.h",
+              "RelativeDocumentMoniker": "airlinecomp\\crew.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\crew.h",
+              "RelativeToolTip": "airlinecomp\\crew.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-15T14:42:39.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "employee.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\employee.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\employee.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\employee.cpp",
+              "RelativeToolTip": "airlinecomp\\employee.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-16T13:03:26.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "security.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\security.h",
+              "RelativeDocumentMoniker": "airlinecomp\\security.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\security.h",
+              "RelativeToolTip": "airlinecomp\\security.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:20:54.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "flightattendant.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\flightattendant.h",
+              "RelativeDocumentMoniker": "airlinecomp\\flightattendant.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\flightattendant.h",
+              "RelativeToolTip": "airlinecomp\\flightattendant.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:21:23.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "booking_system.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\booking_system.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\booking_system.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\booking_system.cpp",
+              "RelativeToolTip": "airlinecomp\\booking_system.cpp",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABwAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-15T16:57:37.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "pilot.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\pilot.h",
+              "RelativeDocumentMoniker": "airlinecomp\\pilot.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\pilot.h",
+              "RelativeToolTip": "airlinecomp\\pilot.h",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:20:26.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "booking_system.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\booking_system.h",
+              "RelativeDocumentMoniker": "airlinecomp\\booking_system.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\booking_system.h",
+              "RelativeToolTip": "airlinecomp\\booking_system.h",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:46:30.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "employee.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\employee.h",
+              "RelativeDocumentMoniker": "airlinecomp\\employee.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\employee.h",
+              "RelativeToolTip": "airlinecomp\\employee.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:20:03.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "boarding_pass.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\boarding_pass.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\boarding_pass.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\boarding_pass.cpp",
+              "RelativeToolTip": "airlinecomp\\boarding_pass.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-16T12:17:15.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "boarding_pass.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\boarding_pass.h",
+              "RelativeDocumentMoniker": "airlinecomp\\boarding_pass.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\boarding_pass.h",
+              "RelativeToolTip": "airlinecomp\\boarding_pass.h",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-15T14:43:29.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "booking.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\booking.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\booking.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\booking.cpp",
+              "RelativeToolTip": "airlinecomp\\booking.cpp",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAACUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-16T12:09:32.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "booking.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\booking.h",
+              "RelativeDocumentMoniker": "airlinecomp\\booking.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\booking.h",
+              "RelativeToolTip": "airlinecomp\\booking.h",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABwAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:46:15.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "booking_seat.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\booking_seat.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\booking_seat.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\booking_seat.cpp",
+              "RelativeToolTip": "airlinecomp\\booking_seat.cpp",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-15T16:57:08.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "booking_seat.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\booking_seat.h",
+              "RelativeDocumentMoniker": "airlinecomp\\booking_seat.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\booking_seat.h",
+              "RelativeToolTip": "airlinecomp\\booking_seat.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-15T14:44:00.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "passenger.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\passenger.h",
+              "RelativeDocumentMoniker": "airlinecomp\\passenger.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\passenger.h",
+              "RelativeToolTip": "airlinecomp\\passenger.h",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAA4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:45:57.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "passport.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\passport.h",
+              "RelativeDocumentMoniker": "airlinecomp\\passport.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\passport.h",
+              "RelativeToolTip": "airlinecomp\\passport.h",
+              "ViewState": "AgIAABMAAAAAAAAAAAAiwCYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:38:14.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "main.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\main.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\main.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\main.cpp",
+              "RelativeToolTip": "airlinecomp\\main.cpp",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAiwEwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-15T15:20:48.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "gate.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\gate.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\gate.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\gate.cpp",
+              "RelativeToolTip": "airlinecomp\\gate.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-15T16:05:52.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "payment.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\payment.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\payment.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\payment.cpp",
+              "RelativeToolTip": "airlinecomp\\payment.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-16T12:27:36.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "currency.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\currency.h",
+              "RelativeDocumentMoniker": "airlinecomp\\currency.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\currency.h",
+              "RelativeToolTip": "airlinecomp\\currency.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-16T12:24:41.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "transaction.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\transaction.h",
+              "RelativeDocumentMoniker": "airlinecomp\\transaction.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\transaction.h",
+              "RelativeToolTip": "airlinecomp\\transaction.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:23:20.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "payment.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\payment.h",
+              "RelativeDocumentMoniker": "airlinecomp\\payment.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\payment.h",
+              "RelativeToolTip": "airlinecomp\\payment.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:23:35.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "flight_cancel.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\flight_cancel.h",
+              "RelativeDocumentMoniker": "airlinecomp\\flight_cancel.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\flight_cancel.h",
+              "RelativeToolTip": "airlinecomp\\flight_cancel.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-15T14:43:50.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "transaction_status.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\transaction_status.h",
+              "RelativeDocumentMoniker": "airlinecomp\\transaction_status.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\transaction_status.h",
+              "RelativeToolTip": "airlinecomp\\transaction_status.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:52:04.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "flight_cancel.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\flight_cancel.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\flight_cancel.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\flight_cancel.cpp",
+              "RelativeToolTip": "airlinecomp\\flight_cancel.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAgwBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-16T12:10:39.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "datetime.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\datetime.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\datetime.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\datetime.cpp",
+              "RelativeToolTip": "airlinecomp\\datetime.cpp",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAcwCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-15T15:18:46.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "visa.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\visa.h",
+              "RelativeDocumentMoniker": "airlinecomp\\visa.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\visa.h",
+              "RelativeToolTip": "airlinecomp\\visa.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:45:16.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "loyalty_program.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\loyalty_program.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\loyalty_program.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\loyalty_program.cpp",
+              "RelativeToolTip": "airlinecomp\\loyalty_program.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-15T16:58:26.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "visa.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\visa.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\visa.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\visa.cpp",
+              "RelativeToolTip": "airlinecomp\\visa.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-15T16:56:21.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "visa_type.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\visa_type.h",
+              "RelativeDocumentMoniker": "airlinecomp\\visa_type.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\visa_type.h",
+              "RelativeToolTip": "airlinecomp\\visa_type.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:51:35.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "check_in.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\check_in.h",
+              "RelativeDocumentMoniker": "airlinecomp\\check_in.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\check_in.h",
+              "RelativeToolTip": "airlinecomp\\check_in.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-15T14:39:43.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "boarding.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\boarding.h",
+              "RelativeDocumentMoniker": "airlinecomp\\boarding.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\boarding.h",
+              "RelativeToolTip": "airlinecomp\\boarding.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-15T14:39:25.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "secure.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\secure.h",
+              "RelativeDocumentMoniker": "airlinecomp\\secure.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\secure.h",
+              "RelativeToolTip": "airlinecomp\\secure.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:48:51.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "baggage_claim.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\baggage_claim.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\baggage_claim.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\baggage_claim.cpp",
+              "RelativeToolTip": "airlinecomp\\baggage_claim.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-15T16:18:12.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "check_in.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\check_in.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\check_in.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\check_in.cpp",
+              "RelativeToolTip": "airlinecomp\\check_in.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-15T16:17:35.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "boarding.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\boarding.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\boarding.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\boarding.cpp",
+              "RelativeToolTip": "airlinecomp\\boarding.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-15T16:17:16.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "blacklist.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\blacklist.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\blacklist.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\blacklist.cpp",
+              "RelativeToolTip": "airlinecomp\\blacklist.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-15T16:16:58.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "secure.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\secure.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\secure.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\secure.cpp",
+              "RelativeToolTip": "airlinecomp\\secure.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-15T16:16:39.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "gate.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\gate.h",
+              "RelativeDocumentMoniker": "airlinecomp\\gate.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\gate.h",
+              "RelativeToolTip": "airlinecomp\\gate.h",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:48:25.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "hangar.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\hangar.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\hangar.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\hangar.cpp",
+              "RelativeToolTip": "airlinecomp\\hangar.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-15T16:06:30.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "terminal.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\terminal.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\terminal.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\terminal.cpp",
+              "RelativeToolTip": "airlinecomp\\terminal.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-15T16:05:31.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "airport.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\airport.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\airport.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\airport.cpp",
+              "RelativeToolTip": "airlinecomp\\airport.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-15T16:05:03.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "hangar.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\hangar.h",
+              "RelativeDocumentMoniker": "airlinecomp\\hangar.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\hangar.h",
+              "RelativeToolTip": "airlinecomp\\hangar.h",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAiwAMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-15T14:39:58.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "terminal.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\terminal.h",
+              "RelativeDocumentMoniker": "airlinecomp\\terminal.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\terminal.h",
+              "RelativeToolTip": "airlinecomp\\terminal.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:48:14.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "aircraft_map.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\aircraft_map.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\aircraft_map.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\aircraft_map.cpp",
+              "RelativeToolTip": "airlinecomp\\aircraft_map.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-15T15:55:11.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "class.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\class.h",
+              "RelativeDocumentMoniker": "airlinecomp\\class.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\class.h",
+              "RelativeToolTip": "airlinecomp\\class.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:51:19.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "model.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\model.h",
+              "RelativeDocumentMoniker": "airlinecomp\\model.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\model.h",
+              "RelativeToolTip": "airlinecomp\\model.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:40:59.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "maintenance.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\maintenance.h",
+              "RelativeDocumentMoniker": "airlinecomp\\maintenance.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\maintenance.h",
+              "RelativeToolTip": "airlinecomp\\maintenance.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:41:30.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "model.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\model.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\model.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\model.cpp",
+              "RelativeToolTip": "airlinecomp\\model.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-15T15:41:53.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "aircraft_type.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\aircraft_type.h",
+              "RelativeDocumentMoniker": "airlinecomp\\aircraft_type.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\aircraft_type.h",
+              "RelativeToolTip": "airlinecomp\\aircraft_type.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-15T15:36:34.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "aircraft.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\aircraft.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\aircraft.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\aircraft.cpp",
+              "RelativeToolTip": "airlinecomp\\aircraft.cpp",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-15T15:42:53.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "person.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\person.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\person.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\person.cpp",
+              "RelativeToolTip": "airlinecomp\\person.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-15T15:19:11.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "identifiable.cpp",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\identifiable.cpp",
+              "RelativeDocumentMoniker": "airlinecomp\\identifiable.cpp",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\identifiable.cpp",
+              "RelativeToolTip": "airlinecomp\\identifiable.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-15T15:18:23.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "flight_status.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\flight_status.h",
+              "RelativeDocumentMoniker": "airlinecomp\\flight_status.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\flight_status.h",
+              "RelativeToolTip": "airlinecomp\\flight_status.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-15T14:41:26.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "coord.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\coord.h",
+              "RelativeDocumentMoniker": "airlinecomp\\coord.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\coord.h",
+              "RelativeToolTip": "airlinecomp\\coord.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:52:42.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "luggage.h",
+              "DocumentMoniker": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\luggage.h",
+              "RelativeDocumentMoniker": "airlinecomp\\luggage.h",
+              "ToolTip": "E:\\c\u002B\\\u0441\u0435\u043C3\\\u043F\u043F\u043E\u0438\u0441\\airlinecomp\\airlinecomp\\luggage.h",
+              "RelativeToolTip": "airlinecomp\\luggage.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T13:52:56.22Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

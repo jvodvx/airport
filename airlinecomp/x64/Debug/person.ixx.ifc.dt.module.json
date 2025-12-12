@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\person.obj",
+            "outputs": [
+                "x64\\Debug\\person.ixx.ifc.dt.module.json",
+                "x64\\Debug\\person.ixx.ifc.dt.d.json",
+                "x64\\Debug\\person.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "person",
+                    "source-path": "e:\\c+\\сем3\\ппоис\\airlinecomp\\airlinecomp\\person.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

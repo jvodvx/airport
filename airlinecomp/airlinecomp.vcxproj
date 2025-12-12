@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="aircraft_type.h" />
+    <ClInclude Include="aircraft.h" />
+    <ClInclude Include="aircraft_map.h" />
+    <ClInclude Include="airline_exception.h" />
+    <ClInclude Include="airport.h" />
+    <ClInclude Include="airspace_exc.h" />
+    <ClInclude Include="air_traffic_control.h" />
+    <ClInclude Include="baggage_claim.h" />
+    <ClInclude Include="blacklist.h" />
+    <ClInclude Include="boarding.h" />
+    <ClInclude Include="boarding_pass.h" />
+    <ClInclude Include="booking.h" />
+    <ClInclude Include="booking_system.h" />
+    <ClInclude Include="catering.h" />
+    <ClInclude Include="check_in.h" />
+    <ClInclude Include="class.h" />
+    <ClInclude Include="coord.h" />
+    <ClInclude Include="crew.h" />
+    <ClInclude Include="currency.h" />
+    <ClInclude Include="datetime.h" />
+    <ClInclude Include="employee.h" />
+    <ClInclude Include="entertainment.h" />
+    <ClInclude Include="flightattendant.h" />
+    <ClInclude Include="flight_cancel.h" />
+    <ClInclude Include="flight_status.h" />
+    <ClInclude Include="flyable.h" />
+    <ClInclude Include="gate.h" />
+    <ClInclude Include="hangar.h" />
+    <ClInclude Include="identifiable.h" />
+    <ClInclude Include="loyalty_program.h" />
+    <ClInclude Include="luggage.h" />
+    <ClInclude Include="maintanable.h" />
+    <ClInclude Include="maintenance.h" />
+    <ClInclude Include="mobile_app.h" />
+    <ClInclude Include="model.h" />
+    <ClInclude Include="passenger.h" />
+    <ClInclude Include="passport.h" />
+    <ClInclude Include="passport_exception.h" />
+    <ClInclude Include="payment.h" />
+    <ClInclude Include="payment_processor.h" />
+    <ClInclude Include="person.h" />
+    <ClInclude Include="pilot.h" />
+    <ClInclude Include="refund.h" />
+    <ClInclude Include="booking_seat.h" />
+    <ClInclude Include="secure.h" />
+    <ClInclude Include="security.h" />
+    <ClInclude Include="security_exc.h" />
+    <ClInclude Include="seat_status.h" />
+    <ClInclude Include="terminal.h" />
+    <ClInclude Include="transaction.h" />
+    <ClInclude Include="transaction_exc.h" />
+    <ClInclude Include="transaction_status.h" />
+    <ClInclude Include="user_session.h" />
+    <ClInclude Include="visa.h" />
+    <ClInclude Include="visa_type.h" />
+    <ClInclude Include="weather.h" />
+    <ClInclude Include="weather_exc.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="aircraft.cpp" />
+    <ClCompile Include="aircraft_map.cpp" />
+    <ClCompile Include="airport.cpp" />
+    <ClCompile Include="air_fraffic_control.cpp" />
+    <ClCompile Include="baggage_claim.cpp" />
+    <ClCompile Include="blacklist.cpp" />
+    <ClCompile Include="boarding.cpp" />
+    <ClCompile Include="boarding_pass.cpp" />
+    <ClCompile Include="booking.cpp" />
+    <ClCompile Include="booking_system.cpp" />
+    <ClCompile Include="catering.cpp" />
+    <ClCompile Include="check_in.cpp" />
+    <ClCompile Include="crew.cpp" />
+    <ClCompile Include="datetime.cpp" />
+    <ClCompile Include="employee.cpp" />
+    <ClCompile Include="entertainment.cpp" />
+    <ClCompile Include="flightattendant.cpp" />
+    <ClCompile Include="flight_cancel.cpp" />
+    <ClCompile Include="gate.cpp" />
+    <ClCompile Include="hangar.cpp" />
+    <ClCompile Include="identifiable.cpp" />
+    <ClCompile Include="loyalty_program.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="maintenance.cpp" />
+    <ClCompile Include="mobile_app.cpp" />
+    <ClCompile Include="model.cpp" />
+    <ClCompile Include="passenger.cpp" />
+    <ClCompile Include="passport.cpp" />
+    <ClCompile Include="payment.cpp" />
+    <ClCompile Include="person.cpp" />
+    <ClCompile Include="pilot.cpp" />
+    <ClCompile Include="refund.cpp" />
+    <ClCompile Include="booking_seat.cpp" />
+    <ClCompile Include="secure.cpp" />
+    <ClCompile Include="security.cpp" />
+    <ClCompile Include="terminal.cpp" />
+    <ClCompile Include="transaction.cpp" />
+    <ClCompile Include="user_session.cpp" />
+    <ClCompile Include="visa.cpp" />
+    <ClCompile Include="weather.cpp" />
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{c89f442c-fce6-4d50-bf6c-8cd59094a7eb}</ProjectGuid>
+    <RootNamespace>airlinecomp</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

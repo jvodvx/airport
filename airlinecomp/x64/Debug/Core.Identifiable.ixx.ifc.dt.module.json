@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\Core.Identifiable.obj",
+            "outputs": [
+                "x64\\Debug\\Core.Identifiable.ixx.ifc.dt.module.json",
+                "x64\\Debug\\Core.Identifiable.ixx.ifc.dt.d.json",
+                "x64\\Debug\\Core.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "Core",
+                    "source-path": "e:\\c+\\сем3\\ппоис\\airlinecomp\\airlinecomp\\core.identifiable.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

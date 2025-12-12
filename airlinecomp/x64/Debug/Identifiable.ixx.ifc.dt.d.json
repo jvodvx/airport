@@ -1,0 +1,10 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "e:\\c+\\сем3\\ппоис\\airlinecomp\\airlinecomp\\identifiable.ixx",
+        "ProvidedModule": "Identifiable",
+        "Includes": [],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

@@ -1,0 +1,378 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Исходные файлы">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Файлы заголовков">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Файлы ресурсов">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Файлы заголовков\core">
+      <UniqueIdentifier>{052fce39-9f55-4484-bc97-7d1ee79ed75e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Файлы заголовков\domain">
+      <UniqueIdentifier>{73fcd68e-61db-401a-bcc6-d572c5d850a8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Файлы заголовков\interfaces">
+      <UniqueIdentifier>{9bd38a01-b2a8-4f47-83d4-592dd807b802}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Файлы заголовков\exceptions">
+      <UniqueIdentifier>{511d969b-db35-4ee5-a47e-5f372da936a1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Файлы ресурсов\core">
+      <UniqueIdentifier>{a3a8c739-a63e-4af0-9b5c-443e65b72d16}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Файлы ресурсов\domain">
+      <UniqueIdentifier>{a8208cdf-52cf-44f9-a53a-f7590f375ab8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Файлы ресурсов\interfaces">
+      <UniqueIdentifier>{844c8c33-e27a-422f-ab27-2f0a9c992c8d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Файлы ресурсов\exceptions">
+      <UniqueIdentifier>{225b25c0-9e6c-4d54-b7a6-028472eb6ba5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Файлы заголовков\domain\personnel">
+      <UniqueIdentifier>{38c95580-5c1b-4813-864d-36fc905e8728}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Файлы заголовков\domain\aircraft">
+      <UniqueIdentifier>{d7eaaf93-c015-4926-a9f8-20b539160f40}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Файлы заголовков\domain\finance">
+      <UniqueIdentifier>{cf881ca4-814e-4440-a953-bdbf18fce4dd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Файлы заголовков\domain\booking">
+      <UniqueIdentifier>{f879b40c-3a57-4a5c-ac35-38ec395000be}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Файлы заголовков\domain\airport">
+      <UniqueIdentifier>{6b4720f4-b9f0-4144-91cd-10ef2d848cd3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Файлы заголовков\domain\services">
+      <UniqueIdentifier>{d79c9bfe-6e8e-43d0-a81a-a356c8a094e5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Файлы заголовков\enums">
+      <UniqueIdentifier>{2d47a4d5-1283-40c2-9d2b-d34354b4a7ca}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Файлы заголовков\utilities">
+      <UniqueIdentifier>{878882ce-a361-4293-85db-d036297ac280}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Файлы ресурсов\domain\aircraft">
+      <UniqueIdentifier>{59a7b50f-be5a-4d1c-aad6-51674cc2c4a3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Файлы ресурсов\domain\airport">
+      <UniqueIdentifier>{e3b9e779-fbde-4e43-b822-a58a8803eb8c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Файлы ресурсов\domain\booking">
+      <UniqueIdentifier>{f6e0e9bb-241a-4fb1-839f-aa9b3690a272}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Файлы ресурсов\domain\finance">
+      <UniqueIdentifier>{d779e576-8038-434e-b7c2-a73f72c66580}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Файлы ресурсов\domain\personnel">
+      <UniqueIdentifier>{cfd5d0e3-0b99-420f-bb84-baeedc868867}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Файлы ресурсов\domain\services">
+      <UniqueIdentifier>{fde961d7-816d-4717-a58b-2f32a402f0e4}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="identifiable.h">
+      <Filter>Файлы заголовков\core</Filter>
+    </ClInclude>
+    <ClInclude Include="person.h">
+      <Filter>Файлы заголовков\core</Filter>
+    </ClInclude>
+    <ClInclude Include="datetime.h">
+      <Filter>Файлы заголовков\core</Filter>
+    </ClInclude>
+    <ClInclude Include="employee.h">
+      <Filter>Файлы заголовков\domain\personnel</Filter>
+    </ClInclude>
+    <ClInclude Include="pilot.h">
+      <Filter>Файлы заголовков\domain\personnel</Filter>
+    </ClInclude>
+    <ClInclude Include="security.h">
+      <Filter>Файлы заголовков\domain\personnel</Filter>
+    </ClInclude>
+    <ClInclude Include="flightattendant.h">
+      <Filter>Файлы заголовков\domain\personnel</Filter>
+    </ClInclude>
+    <ClInclude Include="aircraft.h">
+      <Filter>Файлы заголовков\domain\aircraft</Filter>
+    </ClInclude>
+    <ClInclude Include="transaction.h">
+      <Filter>Файлы заголовков\domain\finance</Filter>
+    </ClInclude>
+    <ClInclude Include="payment.h">
+      <Filter>Файлы заголовков\domain\finance</Filter>
+    </ClInclude>
+    <ClInclude Include="refund.h">
+      <Filter>Файлы заголовков\domain\finance</Filter>
+    </ClInclude>
+    <ClInclude Include="flyable.h">
+      <Filter>Файлы заголовков\interfaces</Filter>
+    </ClInclude>
+    <ClInclude Include="maintanable.h">
+      <Filter>Файлы заголовков\interfaces</Filter>
+    </ClInclude>
+    <ClInclude Include="payment_processor.h">
+      <Filter>Файлы заголовков\interfaces</Filter>
+    </ClInclude>
+    <ClInclude Include="airline_exception.h">
+      <Filter>Файлы заголовков\exceptions</Filter>
+    </ClInclude>
+    <ClInclude Include="security_exc.h">
+      <Filter>Файлы заголовков\exceptions</Filter>
+    </ClInclude>
+    <ClInclude Include="passport.h">
+      <Filter>Файлы заголовков\domain\booking</Filter>
+    </ClInclude>
+    <ClInclude Include="model.h">
+      <Filter>Файлы заголовков\domain\aircraft</Filter>
+    </ClInclude>
+    <ClInclude Include="maintenance.h">
+      <Filter>Файлы заголовков\domain\aircraft</Filter>
+    </ClInclude>
+    <ClInclude Include="visa.h">
+      <Filter>Файлы заголовков\domain\booking</Filter>
+    </ClInclude>
+    <ClInclude Include="passenger.h">
+      <Filter>Файлы заголовков\domain\booking</Filter>
+    </ClInclude>
+    <ClInclude Include="booking.h">
+      <Filter>Файлы заголовков\domain\booking</Filter>
+    </ClInclude>
+    <ClInclude Include="booking_system.h">
+      <Filter>Файлы заголовков\domain\booking</Filter>
+    </ClInclude>
+    <ClInclude Include="airport.h">
+      <Filter>Файлы заголовков\domain\airport</Filter>
+    </ClInclude>
+    <ClInclude Include="terminal.h">
+      <Filter>Файлы заголовков\domain\airport</Filter>
+    </ClInclude>
+    <ClInclude Include="gate.h">
+      <Filter>Файлы заголовков\domain\airport</Filter>
+    </ClInclude>
+    <ClInclude Include="secure.h">
+      <Filter>Файлы заголовков\domain\airport</Filter>
+    </ClInclude>
+    <ClInclude Include="weather.h">
+      <Filter>Файлы заголовков\domain\services</Filter>
+    </ClInclude>
+    <ClInclude Include="catering.h">
+      <Filter>Файлы заголовков\domain\services</Filter>
+    </ClInclude>
+    <ClInclude Include="entertainment.h">
+      <Filter>Файлы заголовков\domain\services</Filter>
+    </ClInclude>
+    <ClInclude Include="seat_status.h">
+      <Filter>Файлы заголовков\enums</Filter>
+    </ClInclude>
+    <ClInclude Include="class.h">
+      <Filter>Файлы заголовков\enums</Filter>
+    </ClInclude>
+    <ClInclude Include="visa_type.h">
+      <Filter>Файлы заголовков\enums</Filter>
+    </ClInclude>
+    <ClInclude Include="transaction_status.h">
+      <Filter>Файлы заголовков\enums</Filter>
+    </ClInclude>
+    <ClInclude Include="coord.h">
+      <Filter>Файлы заголовков\utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="luggage.h">
+      <Filter>Файлы заголовков\utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="aircraft_map.h">
+      <Filter>Файлы заголовков\domain\aircraft</Filter>
+    </ClInclude>
+    <ClInclude Include="baggage_claim.h">
+      <Filter>Файлы заголовков\domain\airport</Filter>
+    </ClInclude>
+    <ClInclude Include="blacklist.h">
+      <Filter>Файлы заголовков\domain\airport</Filter>
+    </ClInclude>
+    <ClInclude Include="boarding.h">
+      <Filter>Файлы заголовков\domain\airport</Filter>
+    </ClInclude>
+    <ClInclude Include="check_in.h">
+      <Filter>Файлы заголовков\domain\airport</Filter>
+    </ClInclude>
+    <ClInclude Include="hangar.h">
+      <Filter>Файлы заголовков\domain\airport</Filter>
+    </ClInclude>
+    <ClInclude Include="air_traffic_control.h">
+      <Filter>Файлы заголовков\domain\airport</Filter>
+    </ClInclude>
+    <ClInclude Include="flight_status.h">
+      <Filter>Файлы заголовков\enums</Filter>
+    </ClInclude>
+    <ClInclude Include="mobile_app.h">
+      <Filter>Файлы заголовков\domain\services</Filter>
+    </ClInclude>
+    <ClInclude Include="user_session.h">
+      <Filter>Файлы заголовков\domain\services</Filter>
+    </ClInclude>
+    <ClInclude Include="crew.h">
+      <Filter>Файлы заголовков\domain\personnel</Filter>
+    </ClInclude>
+    <ClInclude Include="boarding_pass.h">
+      <Filter>Файлы заголовков\domain\booking</Filter>
+    </ClInclude>
+    <ClInclude Include="flight_cancel.h">
+      <Filter>Файлы заголовков\domain\booking</Filter>
+    </ClInclude>
+    <ClInclude Include="booking_seat.h">
+      <Filter>Файлы заголовков\domain\booking</Filter>
+    </ClInclude>
+    <ClInclude Include="loyalty_program.h">
+      <Filter>Файлы заголовков\domain\booking</Filter>
+    </ClInclude>
+    <ClInclude Include="aircraft_type.h">
+      <Filter>Файлы заголовков\enums</Filter>
+    </ClInclude>
+    <ClInclude Include="currency.h">
+      <Filter>Файлы заголовков\enums</Filter>
+    </ClInclude>
+    <ClInclude Include="passport_exception.h">
+      <Filter>Файлы заголовков\exceptions</Filter>
+    </ClInclude>
+    <ClInclude Include="transaction_exc.h">
+      <Filter>Файлы заголовков\exceptions</Filter>
+    </ClInclude>
+    <ClInclude Include="weather_exc.h">
+      <Filter>Файлы заголовков\exceptions</Filter>
+    </ClInclude>
+    <ClInclude Include="airspace_exc.h">
+      <Filter>Файлы заголовков\exceptions</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="identifiable.cpp">
+      <Filter>Файлы ресурсов\core</Filter>
+    </ClCompile>
+    <ClCompile Include="datetime.cpp">
+      <Filter>Файлы ресурсов\core</Filter>
+    </ClCompile>
+    <ClCompile Include="person.cpp">
+      <Filter>Файлы ресурсов\core</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>Файлы ресурсов</Filter>
+    </ClCompile>
+    <ClCompile Include="model.cpp">
+      <Filter>Файлы ресурсов\domain\aircraft</Filter>
+    </ClCompile>
+    <ClCompile Include="aircraft.cpp">
+      <Filter>Файлы ресурсов\domain\aircraft</Filter>
+    </ClCompile>
+    <ClCompile Include="maintenance.cpp">
+      <Filter>Файлы ресурсов\domain\aircraft</Filter>
+    </ClCompile>
+    <ClCompile Include="aircraft_map.cpp">
+      <Filter>Файлы ресурсов\domain\aircraft</Filter>
+    </ClCompile>
+    <ClCompile Include="airport.cpp">
+      <Filter>Файлы ресурсов\domain\airport</Filter>
+    </ClCompile>
+    <ClCompile Include="terminal.cpp">
+      <Filter>Файлы ресурсов\domain\airport</Filter>
+    </ClCompile>
+    <ClCompile Include="gate.cpp">
+      <Filter>Файлы ресурсов\domain\airport</Filter>
+    </ClCompile>
+    <ClCompile Include="hangar.cpp">
+      <Filter>Файлы ресурсов\domain\airport</Filter>
+    </ClCompile>
+    <ClCompile Include="air_fraffic_control.cpp">
+      <Filter>Файлы ресурсов\domain\airport</Filter>
+    </ClCompile>
+    <ClCompile Include="secure.cpp">
+      <Filter>Файлы ресурсов\domain\airport</Filter>
+    </ClCompile>
+    <ClCompile Include="blacklist.cpp">
+      <Filter>Файлы ресурсов\domain\airport</Filter>
+    </ClCompile>
+    <ClCompile Include="boarding.cpp">
+      <Filter>Файлы ресурсов\domain\airport</Filter>
+    </ClCompile>
+    <ClCompile Include="check_in.cpp">
+      <Filter>Файлы ресурсов\domain\airport</Filter>
+    </ClCompile>
+    <ClCompile Include="baggage_claim.cpp">
+      <Filter>Файлы ресурсов\domain\airport</Filter>
+    </ClCompile>
+    <ClCompile Include="passport.cpp">
+      <Filter>Файлы ресурсов\domain\booking</Filter>
+    </ClCompile>
+    <ClCompile Include="visa.cpp">
+      <Filter>Файлы ресурсов\domain\booking</Filter>
+    </ClCompile>
+    <ClCompile Include="passenger.cpp">
+      <Filter>Файлы ресурсов\domain\booking</Filter>
+    </ClCompile>
+    <ClCompile Include="booking_seat.cpp">
+      <Filter>Файлы ресурсов\domain\booking</Filter>
+    </ClCompile>
+    <ClCompile Include="booking_system.cpp">
+      <Filter>Файлы ресурсов\domain\booking</Filter>
+    </ClCompile>
+    <ClCompile Include="loyalty_program.cpp">
+      <Filter>Файлы ресурсов\domain\booking</Filter>
+    </ClCompile>
+    <ClCompile Include="booking.cpp">
+      <Filter>Файлы ресурсов\domain\booking</Filter>
+    </ClCompile>
+    <ClCompile Include="flight_cancel.cpp">
+      <Filter>Файлы ресурсов\domain\booking</Filter>
+    </ClCompile>
+    <ClCompile Include="boarding_pass.cpp">
+      <Filter>Файлы ресурсов\domain\booking</Filter>
+    </ClCompile>
+    <ClCompile Include="transaction.cpp">
+      <Filter>Файлы ресурсов\domain\finance</Filter>
+    </ClCompile>
+    <ClCompile Include="payment.cpp">
+      <Filter>Файлы ресурсов\domain\finance</Filter>
+    </ClCompile>
+    <ClCompile Include="refund.cpp">
+      <Filter>Файлы ресурсов\domain\finance</Filter>
+    </ClCompile>
+    <ClCompile Include="employee.cpp">
+      <Filter>Файлы ресурсов\domain\personnel</Filter>
+    </ClCompile>
+    <ClCompile Include="pilot.cpp">
+      <Filter>Файлы ресурсов\domain\personnel</Filter>
+    </ClCompile>
+    <ClCompile Include="flightattendant.cpp">
+      <Filter>Файлы ресурсов\domain\personnel</Filter>
+    </ClCompile>
+    <ClCompile Include="security.cpp">
+      <Filter>Файлы ресурсов\domain\personnel</Filter>
+    </ClCompile>
+    <ClCompile Include="crew.cpp">
+      <Filter>Файлы ресурсов\domain\personnel</Filter>
+    </ClCompile>
+    <ClCompile Include="weather.cpp">
+      <Filter>Файлы ресурсов\domain\services</Filter>
+    </ClCompile>
+    <ClCompile Include="catering.cpp">
+      <Filter>Файлы ресурсов\domain\services</Filter>
+    </ClCompile>
+    <ClCompile Include="entertainment.cpp">
+      <Filter>Файлы ресурсов\domain\services</Filter>
+    </ClCompile>
+    <ClCompile Include="user_session.cpp">
+      <Filter>Файлы ресурсов\domain\services</Filter>
+    </ClCompile>
+    <ClCompile Include="mobile_app.cpp">
+      <Filter>Файлы ресурсов\domain\services</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
